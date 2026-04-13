@@ -1,0 +1,16 @@
+# Environments
+venv/
+env/
+.env
+.venv
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Data
+data/
+*.csv
